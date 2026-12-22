@@ -847,6 +847,7 @@
         <article class="obra-card" data-categoria="fauna">
             <a href="obras/piscis.html">
                 <img src="imagenes/obras/piscis.jpg" alt="PISCIS - Obra original de Nicoleta Filip Art">
+                <span class="sello-vendida">VENDIDA</span>
             </a>
             <div class="obra-card-info">
                 <p class="obra-card-titulo">PISCIS</p>
@@ -902,6 +903,7 @@
         <article class="obra-card" data-categoria="floral">
             <a href="obras/rosales-3.html">
                 <img src="imagenes/obras/rosales%203.jpg" alt="ROSALES 3 - Obra floral original en alto relieve de Nicoleta Filip Art">
+                <span class="sello-vendida">VENDIDA</span>
             </a>
             <div class="obra-card-info">
                 <p class="obra-card-titulo">ROSALES 3</p>
@@ -1020,6 +1022,7 @@ document.addEventListener("DOMContentLoaded", async function () {
                     <img
                         src="${obra.imagen}"
                         alt="${obra.titulo} - Obra original de Nicoleta Filip Art">
+                    ${obra.estado === "vendida" ? '<span class="sello-vendida">VENDIDA</span>' : ""}
                 `;
 
             } else {
