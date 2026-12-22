@@ -705,7 +705,7 @@
       "slug": "piscis",
       "imagen": "imagenes/obras/piscis.jpg",
       "ficha": "obras/piscis.html",
-      "estado": "publicada"
+      "estado": "vendida"
     },
     {
       "nf": "NF-071",
@@ -725,7 +725,7 @@
       "slug": "rosales-3",
       "imagen": "imagenes/obras/rosales 3.jpg",
       "ficha": "obras/rosales-3.html",
-      "estado": "publicada"
+      "estado": "vendida"
     },
     {
       "nf": "NF-073",
