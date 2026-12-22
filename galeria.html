@@ -1016,7 +1016,7 @@ document.addEventListener("DOMContentLoaded", async function () {
              * sus fotografías.
              */
 
-            if (obra.estado === "publicada") {
+            if (obra.estado === "publicada" || obra.estado === "vendida") {
 
                 enlaceImagen.innerHTML = `
                     <img
