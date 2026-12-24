@@ -764,7 +764,8 @@
       "slug": "conexion",
       "imagen": "imagenes/obras/conexion.jpg",
       "ficha": "obras/conexion.html",
-      "estado": "vendida"
+      "estado": "vendida",
+      "dimensiones": "37 × 50 cm"
     }
   ]
 }
