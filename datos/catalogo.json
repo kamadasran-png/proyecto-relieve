@@ -1,7 +1,7 @@
 {
   "proyecto": "NICOLETA FILIP ART",
   "version": 1,
-  "numeracion": "NF-001 → NF-075",
+  "numeracion": "NF-001 → NF-076",
   "codigo_interno": true,
   "mostrar_nf_al_publico": false,
   "solicitud_informacion": "El código NF se conserva internamente y se facilita únicamente cuando alguien solicita información sobre la obra.",
@@ -756,6 +756,15 @@
       "imagen": "imagenes/obras/montaña 1.png",
       "ficha": "obras/montana-1.html",
       "estado": "publicada"
+    },
+    {
+      "nf": "NF-076",
+      "titulo": "CONEXIÓN",
+      "categoria": "Composiciones mixtas",
+      "slug": "conexion",
+      "imagen": "imagenes/obras/conexion.jpg",
+      "ficha": "obras/conexion.html",
+      "estado": "vendida"
     }
   ]
 }
